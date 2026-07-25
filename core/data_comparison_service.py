@@ -62,15 +62,17 @@ class DataComparisonService:
                 if status == "failed_self_validation":
                     results.append(
                         {
-                            "Rule ID": rule_id,
-                            "Error ID": error_id,
-                            "Audit Domain": domain,
-                            "Target Domain": domain,
-                            "USUBJID": usubjid,
-                            "Variable": "",
-                            "Original and Dirty csv imputation match": "No",
-                            "Validation Status": "SELF VALIDATION FAILED",
-                            "Comments": str(
+                            ReportColumn.RULE_ID: rule_id,
+                            ReportColumn.ERROR_ID: error_id,
+                            ReportColumn.AUDIT_DOMAIN: domain,
+                            ReportColumn.TARGET_DOMAIN: domain,
+                            ReportColumn.USUBJID: usubjid,
+                            ReportColumn.VARIABLE: "",
+                            ReportColumn.IMPUTATION_MATCH: MatchResult.NO,
+                            ReportColumn.VALIDATION_STATUS: (
+                                ValidationStatus.SELF_VALIDATION_FAILED
+                            ),
+                            ReportColumn.COMMENTS: str(
                                 detail_row.get("failure_reason", "")
                             ).strip(),
                         }
@@ -116,14 +118,14 @@ class DataComparisonService:
                 ):
                     results.append(
                         {
-                            "Rule ID": rule_id,
-                            "Error ID": error_id,
-                            "Audit Domain": domain,
-                            "Target Domain": target_domain,
-                            "USUBJID": usubjid,
-                            "Original and Dirty csv imputation match": "No",
-                            "Validation Status": "FAIL",
-                            "Comments": (
+                            ReportColumn.RULE_ID: rule_id,
+                            ReportColumn.ERROR_ID: error_id,
+                            ReportColumn.AUDIT_DOMAIN: domain,
+                            ReportColumn.TARGET_DOMAIN: target_domain,
+                            ReportColumn.USUBJID: usubjid,
+                            ReportColumn.IMPUTATION_MATCH: MatchResult.NO,
+                            ReportColumn.VALIDATION_STATUS: ValidationStatus.FAIL,
+                            ReportColumn.COMMENTS: (
                                 f"{target_domain}.csv missing in original "
                                 "or dirty folder"
                             ),
@@ -433,27 +435,33 @@ class DataComparisonService:
 
                     results.append(
                         {
-                            "Rule ID": rule_id,
-                            "Error ID": error_id,
-                            "Audit Domain": domain,
-                            "Target Domain": target_domain,
-                            "USUBJID": usubjid,
-                            "Variable": variable,
-                            "Audit Row Index": row_index,
-                            "CSV Row Index Checked": csv_row_number,
-                            "Expected Original Value": expected_original,
-                            "Actual Original Value": actual_original,
-                            "Expected Injected Value": expected_injected,
-                            "Actual Dirty Value": actual_dirty,
-                            "Original Match": "Yes" if original_match else "No",
-                            "Dirty Match": "Yes" if dirty_match else "No",
-                            "Original and Dirty csv imputation match": (
-                                "Yes" if imputation_match else "No"
+                            ReportColumn.RULE_ID: rule_id,
+                            ReportColumn.ERROR_ID: error_id,
+                            ReportColumn.AUDIT_DOMAIN: domain,
+                            ReportColumn.TARGET_DOMAIN: target_domain,
+                            ReportColumn.USUBJID: usubjid,
+                            ReportColumn.VARIABLE: variable,
+                            ReportColumn.AUDIT_ROW_INDEX: row_index,
+                            ReportColumn.CSV_ROW_INDEX_CHECKED: csv_row_number,
+                            ReportColumn.EXPECTED_ORIGINAL: expected_original,
+                            ReportColumn.ACTUAL_ORIGINAL: actual_original,
+                            ReportColumn.EXPECTED_DIRTY: expected_injected,
+                            ReportColumn.ACTUAL_DIRTY: actual_dirty,
+                            ReportColumn.ORIGINAL_MATCH: (
+                                MatchResult.YES if original_match else MatchResult.NO
                             ),
-                            "Validation Status": (
-                                "PASS" if imputation_match else "FAIL"
+                            ReportColumn.DIRTY_MATCH: (
+                                MatchResult.YES if dirty_match else MatchResult.NO
                             ),
-                            "Comments": (
+                            ReportColumn.IMPUTATION_MATCH: (
+                                MatchResult.YES if imputation_match else MatchResult.NO
+                            ),
+                            ReportColumn.VALIDATION_STATUS: (
+                                ValidationStatus.PASS
+                                if imputation_match
+                                else ValidationStatus.FAIL
+                            ),
+                            ReportColumn.COMMENTS: (
                                 "Imputation verified successfully"
                                 if imputation_match
                                 else "Original or dirty value mismatch"
@@ -591,23 +599,23 @@ class DataComparisonService:
         comments: str,
     ) -> dict:
         return {
-            "Rule ID": rule_id,
-            "Error ID": error_id,
-            "Audit Domain": audit_domain,
-            "Target Domain": target_domain,
-            "USUBJID": usubjid,
-            "Variable": variable,
-            "Audit Row Index": audit_row_index,
-            "CSV Row Index Checked": csv_row_index_checked,
-            "Expected Original Value": expected_original_value,
-            "Actual Original Value": actual_original_value,
-            "Expected Injected Value": expected_injected_value,
-            "Actual Dirty Value": actual_dirty_value,
-            "Original Match": original_match,
-            "Dirty Match": dirty_match,
-            "Original and Dirty csv imputation match": imputation_match,
-            "Validation Status": validation_status,
-            "Comments": comments,
+            ReportColumn.RULE_ID: rule_id,
+            ReportColumn.ERROR_ID: error_id,
+            ReportColumn.AUDIT_DOMAIN: audit_domain,
+            ReportColumn.TARGET_DOMAIN: target_domain,
+            ReportColumn.USUBJID: usubjid,
+            ReportColumn.VARIABLE: variable,
+            ReportColumn.AUDIT_ROW_INDEX: audit_row_index,
+            ReportColumn.CSV_ROW_INDEX_CHECKED: csv_row_index_checked,
+            ReportColumn.EXPECTED_ORIGINAL: expected_original_value,
+            ReportColumn.ACTUAL_ORIGINAL: actual_original_value,
+            ReportColumn.EXPECTED_DIRTY: expected_injected_value,
+            ReportColumn.ACTUAL_DIRTY: actual_dirty_value,
+            ReportColumn.ORIGINAL_MATCH: original_match,
+            ReportColumn.DIRTY_MATCH: dirty_match,
+            ReportColumn.IMPUTATION_MATCH: imputation_match,
+            ReportColumn.VALIDATION_STATUS: validation_status,
+            ReportColumn.COMMENTS: comments,
         }
 
     def _validate_row_deleted_by_key_value(
@@ -1131,16 +1139,16 @@ class DataComparisonService:
         comments: str,
     ) -> dict:
         return {
-            "Rule ID": rule_id,
-            "Error ID": error_id,
-            "Audit Domain": audit_domain,
-            "Target Domain": target_domain,
-            "USUBJID": usubjid,
-            "Variable": variable,
-            "CSV Row Index Checked": csv_row_number,
-            "Original and Dirty csv imputation match": "No",
-            "Validation Status": "FAIL",
-            "Comments": comments,
+            ReportColumn.RULE_ID: rule_id,
+            ReportColumn.ERROR_ID: error_id,
+            ReportColumn.AUDIT_DOMAIN: audit_domain,
+            ReportColumn.TARGET_DOMAIN: target_domain,
+            ReportColumn.USUBJID: usubjid,
+            ReportColumn.VARIABLE: variable,
+            ReportColumn.CSV_ROW_INDEX_CHECKED: csv_row_number,
+            ReportColumn.IMPUTATION_MATCH: MatchResult.NO,
+            ReportColumn.VALIDATION_STATUS: ValidationStatus.FAIL,
+            ReportColumn.COMMENTS: comments,
         }
 
     def _normalize_value(self, value: object) -> str:
