@@ -7,6 +7,7 @@ class Primitive:
     POPULATE_FORBIDDEN = "populate_forbidden"
     CROSS_DOMAIN_MISMATCH = "cross_domain_mismatch"
     CROSS_DOMAIN_ORPHAN = "cross_domain_orphan"
+    DROP_DOMAIN = "drop_domain"
     DROP_COLUMN = "drop_column"
     DROP_COLUMNS = "drop_columns"
     ADD_COLUMN = "add_column"

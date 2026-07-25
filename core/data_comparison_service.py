@@ -92,7 +92,7 @@ class DataComparisonService:
 
                 # Handle complete domain deletion
                 if (
-                    primitive == "drop_domain"
+                    primitive == Primitive.DROP_DOMAIN
                     and "__domain__" in variables_modified
                 ):
 
@@ -110,7 +110,7 @@ class DataComparisonService:
                     continue
 
                 if (
-                    primitive != "drop_domain"
+                    primitive != Primitive.DROP_DOMAIN
                     and (
                         not original_file.exists()
                         or not dirty_file.exists()
@@ -174,7 +174,7 @@ class DataComparisonService:
                         )
                         continue
 
-                    if primitive in ("drop_column", "drop_columns"):
+                    if primitive in (Primitive.DROP_COLUMN, Primitive.DROP_COLUMNS):
 
                         results.append(
                             self._validate_drop_column(
@@ -190,7 +190,7 @@ class DataComparisonService:
 
                         continue
 
-                    if primitive == "delete_row":
+                    if primitive == Primitive.DELETE_ROW:
                         results.append(
                             self._validate_delete_row_by_index(
                                 rule_id=rule_id,
@@ -226,7 +226,7 @@ class DataComparisonService:
                         )
                         continue
 
-                    if primitive == "duplicate_with_mutation":
+                    if primitive == Primitive.DUPLICATE_WITH_MUTATION:
 
                         results.append(
                             self._validate_duplicate_with_mutation(
