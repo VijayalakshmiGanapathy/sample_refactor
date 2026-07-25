@@ -9081,3 +9081,543 @@
 2026-07-25 12:53:16 | RUN-20260725-125256-8537 | INFO    | Mode B Reports    : 1
 2026-07-25 12:53:16 | RUN-20260725-125256-8537 | INFO    | Execution Time    : 18.94 sec
 2026-07-25 12:53:16 | RUN-20260725-125256-8537 | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=TS
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=SV
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:25 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | ERROR   | Original vs dirty comparison failed : boom
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_read_csv_file_success0\data.csv
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_read_csv_file_failure0\missing.csv
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_read_excel_sheet_success0\book.xlsx | sheet: Rules
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_issue_summary_uses_skipro0\p21.xlsx | sheet: Issue Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_read_excel_sheet_value_er0\book.xlsx | sheet: Missing
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_read_excel_sheet_general_0\book.xlsx | sheet: Rules
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Cleaning DataFrame column names.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Starting TD Validation Automation
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Automation Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Automation Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | SUCCESS | Mode B Validation Completed Successfully.
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Automation Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | SUCCESS | Automation Completed
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Automation Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | SUCCESS | Automation Completed
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | Automation Summary
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ============================================================
+2026-07-25 13:01:26 | RUN-20260725-130122-0F7F | INFO    | ----------------------------------------------------------------------
+2026-07-25 13:01:27 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Generating TD Validation Report
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_generate_report_adds_seri0\report.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Writing Excel Report.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Excel Report Saved Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Generating TD Validation Report
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_generate_report_creates_w0\out\report.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Writing Excel Report.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Excel Report Saved Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Generating TD Validation Report
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_generate_report_creates_p0\nested\dir\report.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Writing Excel Report.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Excel Report Saved Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Generating TD Validation Report
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_generate_report_empty_dat0\empty.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Writing Excel Report.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Excel Report Saved Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Generating TD Validation Report
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Preparing Summary Sheet.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_generate_report_write_fai0\report.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | ERROR   | Failed to generate TD Validation Report for batch B03 : disk full
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Validating required columns for sheet [Sheet]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | All required columns are present in [Sheet]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | ERROR   | Missing columns in [Batches]: Rule ID, Domain
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Loading Working Rules...
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | All required columns are present in [Batches]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Filtering Batch : B03_DM_arm_age_flags_p1
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Filtering Host Generator Key : HOST-A
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Working Rules Loaded : 2
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Loading SDTMIG Workbook...
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | SDTMIG Workbook Loaded Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Loading P21 Report : P21_B03_RUN1.xlsx
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | P21 Report Loaded Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | WARNING | P21 Report not found for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Rule [SD0001] Validation Completed : PASS
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Rule [SD0001] Validation Completed : FAIL
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Started
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Total Working Rules : 1
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | SDTMIG Master Loaded Successfully
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Validating Rule ID : SD0001
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Validation Completed Successfully.
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Total Records Generated : 1
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | TD Validation Started
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | ================================================================================
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | ERROR   | Error while validating Rule IDs. : bad sheet
+2026-07-25 13:01:28 | RUN-20260725-130122-0F7F | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0002']
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_run_success0) host_generator_key=HOST-A
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=HOST-A
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Filtered working rules row count: 1
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Original vs Dirty comparison completed.
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Building rule validation results...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Rule validation results built successfully.
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Working Rule IDs: 1 | Summary Rule IDs: 1 | Skipped Rule IDs: []
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Excel report generation...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Test Validation Report Generated Successfully
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_run_host_generator_key_no0) host_generator_key=None
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=None
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Filtered working rules row count: 2
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Original vs Dirty comparison completed.
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Building rule validation results...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Rule validation results built successfully.
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0003']
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Excel report generation...
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Test Validation Report Generated Successfully
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-78\test_run_failure_reraises0) host_generator_key=HOST-A
+2026-07-25 13:01:29 | RUN-20260725-130122-0F7F | ERROR   | Mode A validation failed for batch B03_DM_arm_age_flags_p1 : missing
+2026-07-25 14:16:58 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:58 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:58 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=TS
+2026-07-25 14:16:59 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=SV
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | ERROR   | Original vs dirty comparison failed : boom
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_read_csv_file_success0\data.csv
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_read_csv_file_failure0\missing.csv
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_read_excel_sheet_success0\book.xlsx | sheet: Rules
+2026-07-25 14:17:00 | RUN-20260725-141655-4A74 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_issue_summary_uses_skipro0\p21.xlsx | sheet: Issue Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_read_excel_sheet_value_er0\book.xlsx | sheet: Missing
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_read_excel_sheet_general_0\book.xlsx | sheet: Rules
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Starting TD Validation Automation
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Automation Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Automation Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | SUCCESS | Mode B Validation Completed Successfully.
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Automation Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | SUCCESS | Automation Completed
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Automation Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | SUCCESS | Automation Completed
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | Automation Summary
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ============================================================
+2026-07-25 14:17:01 | RUN-20260725-141655-4A74 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Generating TD Validation Report
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_generate_report_adds_seri0\report.xlsx
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Writing Excel Report.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Generating TD Validation Report
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_generate_report_creates_w0\out\report.xlsx
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Writing Excel Report.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Generating TD Validation Report
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_generate_report_creates_p0\nested\dir\report.xlsx
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Writing Excel Report.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Generating TD Validation Report
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_generate_report_empty_dat0\empty.xlsx
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Writing Excel Report.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Generating TD Validation Report
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_generate_report_write_fai0\report.xlsx
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | ERROR   | Failed to generate TD Validation Report for batch B03 : disk full
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Validating required columns for sheet [Sheet]
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | All required columns are present in [Sheet]
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | ERROR   | Missing columns in [Batches]: Rule ID, Domain
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Loading Working Rules...
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 14:17:02 | RUN-20260725-141655-4A74 | INFO    | All required columns are present in [Batches]
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtering Batch : B03_DM_arm_age_flags_p1
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtering Host Generator Key : HOST-A
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Working Rules Loaded : 2
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Loading SDTMIG Workbook...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | SDTMIG Workbook Loaded Successfully.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Loading P21 Report : P21_B03_RUN1.xlsx
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | P21 Report Loaded Successfully.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | WARNING | P21 Report not found for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Rule [SD0001] Validation Completed : PASS
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Rule [SD0001] Validation Completed : FAIL
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | TD Validation Started
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Total Working Rules : 1
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | SDTMIG Master Loaded Successfully
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Validating Rule ID : SD0001
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Validation Completed Successfully.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Total Records Generated : 1
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | TD Validation Started
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | ================================================================================
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | ERROR   | Error while validating Rule IDs. : bad sheet
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0002']
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_run_success0) host_generator_key=HOST-A
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=HOST-A
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtered working rules row count: 1
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Original vs Dirty comparison completed.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Building rule validation results...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Rule validation results built successfully.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Working Rule IDs: 1 | Summary Rule IDs: 1 | Skipped Rule IDs: []
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Excel report generation...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Test Validation Report Generated Successfully
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_run_host_generator_key_no0) host_generator_key=None
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=None
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Filtered working rules row count: 2
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Original vs Dirty comparison completed.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Building rule validation results...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Rule validation results built successfully.
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0003']
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Excel report generation...
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Test Validation Report Generated Successfully
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-79\test_run_failure_reraises0) host_generator_key=HOST-A
+2026-07-25 14:17:03 | RUN-20260725-141655-4A74 | ERROR   | Mode A validation failed for batch B03_DM_arm_age_flags_p1 : missing
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=TS
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=SV
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:13 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | ERROR   | Original vs dirty comparison failed : boom
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Processing row 1/1 | Rule=SD0001 | Domain=DM
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_read_csv_file_success0\data.csv
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading CSV file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_read_csv_file_failure0\missing.csv
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_read_excel_sheet_success0\book.xlsx | sheet: Rules
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_issue_summary_uses_skipro0\p21.xlsx | sheet: Issue Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_read_excel_sheet_value_er0\book.xlsx | sheet: Missing
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Reading Excel file: C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_read_excel_sheet_general_0\book.xlsx | sheet: Rules
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Cleaning DataFrame column names.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Starting TD Validation Automation
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Automation Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Automation Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | SUCCESS | Mode B Validation Completed Successfully.
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Automation Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | SUCCESS | Automation Completed
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Automation Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | SUCCESS | Automation Completed
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Study : B03_DM_arm_age_flags_p1
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | Automation Summary
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ============================================================
+2026-07-25 14:27:14 | RUN-20260725-142710-A262 | INFO    | ----------------------------------------------------------------------
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Generating TD Validation Report
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_generate_report_adds_seri0\report.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Writing Excel Report.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Generating TD Validation Report
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_generate_report_creates_w0\out\report.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Writing Excel Report.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Generating TD Validation Report
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_generate_report_creates_p0\nested\dir\report.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Writing Excel Report.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Generating TD Validation Report
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_generate_report_empty_dat0\empty.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Writing Excel Report.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Excel Report Saved Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Report Generated Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Generating TD Validation Report
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Preparing Summary Sheet.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Output Report : C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_generate_report_write_fai0\report.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | ERROR   | Failed to generate TD Validation Report for batch B03 : disk full
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Validating required columns for sheet [Sheet]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | All required columns are present in [Sheet]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | ERROR   | Missing columns in [Batches]: Rule ID, Domain
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Loading Working Rules...
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Validating required columns for sheet [Batches]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | All required columns are present in [Batches]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Filtering Batch : B03_DM_arm_age_flags_p1
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Filtering Host Generator Key : HOST-A
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Working Rules Loaded : 2
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Loading SDTMIG Workbook...
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | SDTMIG Workbook Loaded Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Loading P21 Report : P21_B03_RUN1.xlsx
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | P21 Report Loaded Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | WARNING | P21 Report not found for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Rule [SD0001] Validation Completed : PASS
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Processing Rule ID [SD0001] for Batch [B03_DM_arm_age_flags_p1]
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Rule [SD0001] Validation Completed : FAIL
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Started
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Total Working Rules : 1
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | SDTMIG Master Loaded Successfully
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Validating Rule ID : SD0001
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Validation Completed Successfully.
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | Total Records Generated : 1
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | TD Validation Started
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | INFO    | ================================================================================
+2026-07-25 14:27:16 | RUN-20260725-142710-A262 | ERROR   | Error while validating Rule IDs. : bad sheet
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0002']
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_run_success0) host_generator_key=HOST-A
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=HOST-A
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Filtered working rules row count: 1
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Original vs Dirty comparison completed.
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Building rule validation results...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Rule validation results built successfully.
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Working Rule IDs: 1 | Summary Rule IDs: 1 | Skipped Rule IDs: []
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Excel report generation...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Test Validation Report Generated Successfully
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_run_host_generator_key_no0) host_generator_key=None
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Filtering working rules | sheet=Batches batch=B03_DM_arm_age_flags_p1 host_generator_key=None
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Filtered working rules row count: 2
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Original vs Dirty comparison...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Original vs Dirty comparison completed.
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Building rule validation results...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Rule validation results built successfully.
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Working Rule IDs: 2 | Summary Rule IDs: 1 | Skipped Rule IDs: ['SD0003']
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Excel report generation...
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Test Validation Report Generated Successfully
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | INFO    | Starting Mode A validation for batch=B03_DM_arm_age_flags_p1 (folder=C:\Users\Ganapathy S\AppData\Local\Temp\pytest-of-Ganapathy S\pytest-80\test_run_failure_reraises0) host_generator_key=HOST-A
+2026-07-25 14:27:17 | RUN-20260725-142710-A262 | ERROR   | Mode A validation failed for batch B03_DM_arm_age_flags_p1 : missing

@@ -8,6 +8,12 @@ from config import ROW_INDEX_OFFSET, SDTM_DOMAINS
 from core.logger import info, error
 
 
+from core.constants.primitives import Primitive
+from core.constants.validation import ValidationStatus, MatchResult
+from core.constants.audit_keys import AuditKey
+from core.constants.report_columns import ReportColumn
+from core.constants.messages import ValidationMessage
+
 class DataComparisonService:
     """Validate original vs dirty CSV using injection audit details."""
 
@@ -276,8 +282,10 @@ class DataComparisonService:
                         # Dataset-level rules (no USUBJID and no row_index)
                         if (
                             not usubjid
-                            and primitive == "add_column"
+                            and primitive == Primitive.ADD_COLUMN
                         ):
+                            # Skip USUBJID validation.
+                            # Dataset-level add_column validation is handled below.
                             pass
 
                         else:
@@ -298,101 +306,25 @@ class DataComparisonService:
                             continue
 
                    
-                    
                     if variable not in original_df.columns:
+
                         if variable in dirty_df.columns:
 
-                            # ----------------------------------------------------------
-                            # Dataset-level validation (No USUBJID / No Row Index)
-                            # ----------------------------------------------------------
-                            print("usubjid =", repr(usubjid))
-                            print("row_index =", repr(row_index))
-                            print("pandas_index =", repr(pandas_index))
-
-                            if (
-                                not usubjid
-                                and (
-                                    pd.isna(row_index)
-                                    or str(row_index).strip() == ""
-                                )
-                            ):
-                               
-                                actual_values = (
-                                    dirty_df[variable]
-                                    .dropna()
-                                    .astype(str)
-                                    .str.strip()
-                                    .unique()
-                                    .tolist()
-                                )
-
-                                actual_dirty = ", ".join(actual_values)
-
-                                dirty_match = any(
-                                    self._values_match(value, expected_injected)
-                                    for value in actual_values
-                                )
-
-                            else:
-
-                               
-
-                                dirty_row = self._find_matching_row(
-                                    original_df,
-                                    dirty_df,
-                                    pandas_index,
-                                    target_domain,
-                                    usubjid,
-                                )
-                                
-                               
-                                if dirty_row is not None:
-
-                                    actual_dirty = self._normalize_value(
-                                        dirty_row[variable]
-                                    )
-
-                                else:
-
-                                    actual_dirty = ""
-
-                                dirty_match = self._values_match(
-                                    actual_dirty,
-                                    expected_injected,
-                                )
-
                             results.append(
-                                {
-                                    "Rule ID": rule_id,
-                                    "Error ID": error_id,
-                                    "Audit Domain": domain,
-                                    "Target Domain": target_domain,
-                                    "USUBJID": usubjid,
-                                    "Variable": variable,
-                                    "Audit Row Index": row_index,
-                                    "CSV Row Index Checked": csv_row_number,
-                                    "Expected Original Value": (
-                                        "Column not present in original"
-                                    ),
-                                    "Actual Original Value": (
-                                        "Column not present in original"
-                                    ),
-                                    "Expected Injected Value": expected_injected,
-                                    "Actual Dirty Value": actual_dirty,
-                                    "Original Match": "Yes",
-                                    "Dirty Match": "Yes" if dirty_match else "No",
-                                    "Original and Dirty csv imputation match": (
-                                        "Yes" if dirty_match else "No"
-                                    ),
-                                    "Validation Status": (
-                                        "PASS" if dirty_match else "FAIL"
-                                    ),
-                                    "Comments": (
-                                        "New column injection verified successfully"
-                                        if dirty_match
-                                        else "New column injection mismatch"
-                                    ),
-                                }
+                                self._validate_add_column(
+                                    rule_id=rule_id,
+                                    error_id=error_id,
+                                    audit_domain=domain,
+                                    target_domain=target_domain,
+                                    usubjid=usubjid,
+                                    variable=variable,
+                                    row_index=row_index,
+                                    csv_row_number=csv_row_number,
+                                    pandas_index=pandas_index,
+                                    expected_injected=expected_injected,
+                                    original_df=original_df,
+                                    dirty_df=dirty_df,
+                                )
                             )
                             continue
 
@@ -409,6 +341,8 @@ class DataComparisonService:
                             )
                         )
                         continue
+
+                        
 
                     if variable not in dirty_df.columns:
                         results.append(
@@ -622,6 +556,9 @@ class DataComparisonService:
 
         return audit_domain.strip().upper()
 
+    
+
+
     # ------------------------------------------------------------------
     # Shared success-path result-row builder.
     #
@@ -630,6 +567,8 @@ class DataComparisonService:
     # Each caller computes its own field values exactly as before; this
     # helper only removes the duplicated dict-literal boilerplate.
     # ------------------------------------------------------------------
+
+    
 
     def _build_result_row(
         self,
@@ -1571,3 +1510,90 @@ class DataComparisonService:
                 else "Duplicate with mutation mismatch"
             ),
         )
+
+
+
+    def _validate_add_column(
+        self,
+        rule_id: str,
+        error_id: str,
+        audit_domain: str,
+        target_domain: str,
+        usubjid: str,
+        variable: str,
+        row_index,
+        csv_row_number,
+        pandas_index,
+        expected_injected: str,
+        original_df: pd.DataFrame,
+        dirty_df: pd.DataFrame,
+    ) -> dict:
+        """Validate a new column injection."""
+
+        if (
+            not usubjid
+            and (
+                pd.isna(row_index)
+                or str(row_index).strip() == ""
+            )
+        ):
+            actual_values = (
+                dirty_df[variable]
+                .dropna()
+                .astype(str)
+                .str.strip()
+                .unique()
+                .tolist()
+            )
+
+            actual_dirty = ", ".join(actual_values)
+
+            dirty_match = any(
+                self._values_match(value, expected_injected)
+                for value in actual_values
+            )
+
+        else:
+            dirty_row = self._find_matching_row(
+                original_df,
+                dirty_df,
+                pandas_index,
+                target_domain,
+                usubjid,
+            )
+
+            if dirty_row is not None:
+                actual_dirty = self._normalize_value(
+                dirty_row[variable]
+                )
+            else:
+                actual_dirty = ""
+
+            dirty_match = self._values_match(
+                actual_dirty,
+                expected_injected,
+            )
+
+        return self._build_result_row(
+            rule_id=rule_id,
+            error_id=error_id,
+            audit_domain=audit_domain,
+            target_domain=target_domain,
+            usubjid=usubjid,
+            variable=variable,
+            audit_row_index=row_index,
+            csv_row_index_checked=csv_row_number,
+            expected_original_value="Column not present in original",
+            actual_original_value="Column not present in original",
+            expected_injected_value=expected_injected,
+            actual_dirty_value=actual_dirty,
+            original_match="Yes",
+            dirty_match="Yes" if dirty_match else "No",
+            imputation_match="Yes" if dirty_match else "No",
+            validation_status="PASS" if dirty_match else "FAIL",
+            comments=(
+                "New column injection verified successfully"
+                if dirty_match
+                else "New column injection mismatch"
+            ),
+    )
