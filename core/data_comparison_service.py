@@ -147,15 +147,15 @@ class DataComparisonService:
                     variable = str(variable).strip()
 
                     expected_original = self._normalize_value(
-                        values.get("original", "")
+                        values.get(AuditKey.ORIGINAL, "")
                     )
                     expected_injected = self._normalize_value(
-                        values.get("injected", "")
+                        values.get(AuditKey.INJECTED, "")
                     )
 
                     # Handles Batch 14 TS case:
                     # {"TSPARMCD": {"original": "TITLE", "injected": "(row deleted)"}}
-                    if expected_injected.lower() == "(row deleted)":
+                    if expected_injected.lower() == AuditKey.ROW_DELETED.lower():
                         results.append(
                             self._validate_row_deleted_by_key_value(
                                 rule_id=rule_id,
@@ -247,7 +247,7 @@ class DataComparisonService:
 
                         continue
 
-                    if variable == "__row__":
+                    if variable == AuditKey.ROW:
                         if pandas_index is None:
                             results.append(
                                 self._failure_row(
@@ -806,8 +806,12 @@ class DataComparisonService:
         dirty_df: pd.DataFrame,
     ) -> dict:
         """Validate row-count changes between original and dirty data."""
-        expected_original_text = self._normalize_value(values.get("original", ""))
-        expected_injected_text = self._normalize_value(values.get("injected", ""))
+        expected_original_text = self._normalize_value(
+            values.get(AuditKey.ORIGINAL, "")
+        )
+        expected_injected_text = self._normalize_value(
+            values.get(AuditKey.INJECTED, "")
+        )
 
         expected_original_count = self._extract_row_count(expected_original_text)
         expected_dirty_count = self._extract_row_count(expected_injected_text)
@@ -872,7 +876,7 @@ class DataComparisonService:
             audit_domain,
             target_domain,
             usubjid,
-            "__row__",
+            AuditKey.ROW,
             csv_row_number,
             "USUBJID column missing for duplicate row validation",
         )
@@ -894,7 +898,7 @@ class DataComparisonService:
                     audit_domain,
                     target_domain,
                     usubjid,
-                    "__row__",
+                    AuditKey.ROW,
                     csv_row_number,
                     (
                         f"Row index {pandas_index} is out of bounds "
@@ -973,7 +977,7 @@ class DataComparisonService:
                         audit_domain,
                         target_domain,
                         usubjid,
-                        "__row__",
+                        AuditKey.ROW,
                         csv_row_number,
                         (
                             f"Row index {pandas_index} is out of bounds "
@@ -1020,7 +1024,7 @@ class DataComparisonService:
             audit_domain=audit_domain,
             target_domain=target_domain,
             usubjid=usubjid,
-            variable="__row__",
+            variable=AuditKey.ROW,
             audit_row_index=row_index,
             csv_row_index_checked=csv_row_number,
             expected_original_value="unique",
