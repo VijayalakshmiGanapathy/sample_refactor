@@ -205,7 +205,7 @@ class ValidationService:
         rule_id: str,
         skipped_rule_ids: set,
     ) -> str:
-        rule_id = str(rule_id).strip().upper()
+        rule_id = self._normalize_rule_id(rule_id)
         return "Yes" if rule_id in skipped_rule_ids else "No"
 
     def _build_rule_results(
@@ -522,7 +522,7 @@ class ValidationService:
         rule_id: str,
     ) -> pd.DataFrame:
         """Return P21 issue rows matching the supplied rule ID."""
-        rule_id = str(rule_id).strip().upper()
+        rule_id = self._normalize_rule_id(rule_id)
 
         return p21_issue_df[
             p21_issue_df["Pinnacle 21 ID"] == rule_id
@@ -545,7 +545,7 @@ class ValidationService:
         rule_id: str,
     ) -> pd.DataFrame:
         """Return working-rule rows matching the supplied rule ID."""
-        rule_id = str(rule_id).strip().upper()
+        rule_id = self._normalize_rule_id(rule_id)
 
         return working_rules_df[
             working_rules_df["Rule ID"]
@@ -652,7 +652,9 @@ class ValidationService:
                 return str(value.iloc[0]).strip()
         return ""
 
-    
+    def _normalize_rule_id(self, rule_id: str) -> str:
+        """Normalize a rule identifier for consistent comparisons."""
+        return str(rule_id).strip().upper()
 
     def _status(
         self,

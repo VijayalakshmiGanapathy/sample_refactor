@@ -46,18 +46,14 @@ class DataComparisonService:
                         f"Domain={detail_row.get('domain')}"
                     )
 
-                rule_id = str(detail_row.get("rule_id", "")).strip()
-                error_id = str(detail_row.get("error_id", "")).strip()
-                domain = str(detail_row.get("domain", "")).strip()
-                usubjid_value = detail_row.get("USUBJID", "")
-
-                if pd.isna(usubjid_value):
-                    usubjid = ""
-                else:
-                    usubjid = str(usubjid_value).strip()
-                primitive = str(detail_row.get("primitive", "")).strip().lower()
-
-                status = str(detail_row.get("status", "")).strip().lower()
+                (
+                    rule_id,
+                    error_id,
+                    domain,
+                    usubjid,
+                    primitive,
+                    status,
+                ) = self._extract_audit_row_metadata(detail_row)
 
                 if status == "failed_self_validation":
                     results.append(
@@ -376,99 +372,23 @@ class DataComparisonService:
                         )
                         continue
 
-                    actual_original = self._normalize_value(
-                        original_df.iloc[pandas_index][variable]
-                    )
-
-                    # If there is no row identifier (USUBJID/Row Index),
-                    # validate the new column at dataset level.
-
-                    if (
-                        not usubjid
-                        and (
-                            pd.isna(row_index)
-                            or str(row_index).strip() == ""
-                        )
-                    ):
-
-                        actual_values = (
-                            dirty_df[variable]
-                            .dropna()
-                            .astype(str)
-                            .str.strip()
-                            .unique()
-                            .tolist()
-                        )
-
-                        actual_dirty = ", ".join(actual_values)
-
-                    else:
-
-                        dirty_row = self._find_matching_row(
-                            original_df,
-                            dirty_df,
-                            pandas_index,
-                            target_domain,
-                            usubjid,
-                        )
-
-                        if dirty_row is not None:
-
-                            actual_dirty = self._normalize_value(
-                                dirty_row[variable]
-                            )
-
-                        else:
-
-                            actual_dirty = ""
-
-                    original_match = self._values_match(
-                        actual_original,
-                        expected_original,
-                    )
-                    dirty_match = self._values_match(
-                        actual_dirty,
-                        expected_injected,
-                    )
-
-                    imputation_match = original_match and dirty_match
-
                     results.append(
-                        {
-                            ReportColumn.RULE_ID: rule_id,
-                            ReportColumn.ERROR_ID: error_id,
-                            ReportColumn.AUDIT_DOMAIN: domain,
-                            ReportColumn.TARGET_DOMAIN: target_domain,
-                            ReportColumn.USUBJID: usubjid,
-                            ReportColumn.VARIABLE: variable,
-                            ReportColumn.AUDIT_ROW_INDEX: row_index,
-                            ReportColumn.CSV_ROW_INDEX_CHECKED: csv_row_number,
-                            ReportColumn.EXPECTED_ORIGINAL: expected_original,
-                            ReportColumn.ACTUAL_ORIGINAL: actual_original,
-                            ReportColumn.EXPECTED_DIRTY: expected_injected,
-                            ReportColumn.ACTUAL_DIRTY: actual_dirty,
-                            ReportColumn.ORIGINAL_MATCH: (
-                                MatchResult.YES if original_match else MatchResult.NO
-                            ),
-                            ReportColumn.DIRTY_MATCH: (
-                                MatchResult.YES if dirty_match else MatchResult.NO
-                            ),
-                            ReportColumn.IMPUTATION_MATCH: (
-                                MatchResult.YES if imputation_match else MatchResult.NO
-                            ),
-                            ReportColumn.VALIDATION_STATUS: (
-                                ValidationStatus.PASS
-                                if imputation_match
-                                else ValidationStatus.FAIL
-                            ),
-                            ReportColumn.COMMENTS: (
-                                "Imputation verified successfully"
-                                if imputation_match
-                                else "Original or dirty value mismatch"
-                            ),
-                        }
+                        self._validate_value_change(
+                            rule_id=rule_id,
+                            error_id=error_id,
+                            audit_domain=domain,
+                            target_domain=target_domain,
+                            usubjid=usubjid,
+                            variable=variable,
+                            row_index=row_index,
+                            csv_row_number=csv_row_number,
+                            pandas_index=pandas_index,
+                            expected_original=expected_original,
+                            expected_injected=expected_injected,
+                            original_df=original_df,
+                            dirty_df=dirty_df,
+                        )
                     )
-
             results_df = pd.DataFrame(results)
 
             return results_df
@@ -527,6 +447,22 @@ class DataComparisonService:
         return json.loads(
             str(detail_row.get("variables_modified", "{}"))
         )
+
+    def _extract_audit_row_metadata(
+        self,
+        detail_row: pd.Series,
+    ) -> tuple[str, str, str, str, str, str]:
+        """Extract normalized audit row metadata for comparison processing."""
+
+        rule_id = str(detail_row.get("rule_id", "")).strip()
+        error_id = str(detail_row.get("error_id", "")).strip()
+        domain = str(detail_row.get("domain", "")).strip()
+        usubjid_value = detail_row.get("USUBJID", "")
+        usubjid = "" if pd.isna(usubjid_value) else str(usubjid_value).strip()
+        primitive = str(detail_row.get("primitive", "")).strip().lower()
+        status = str(detail_row.get("status", "")).strip().lower()
+
+        return rule_id, error_id, domain, usubjid, primitive, status
 
 
     def _get_row_indexes(
@@ -1626,4 +1562,84 @@ class DataComparisonService:
         original_df: pd.DataFrame,
         dirty_df: pd.DataFrame,
     ) -> dict:
-        pass
+        actual_original = self._normalize_value(
+            original_df.iloc[pandas_index][variable]
+        )
+
+        if (
+            not usubjid
+            and (
+                pd.isna(row_index)
+                or str(row_index).strip() == ""
+            )
+        ):
+            actual_values = (
+                dirty_df[variable]
+                .dropna()
+                .astype(str)
+                .str.strip()
+                .unique()
+                .tolist()
+            )
+
+            actual_dirty = ", ".join(actual_values)
+        else:
+            dirty_row = self._find_matching_row(
+                original_df,
+                dirty_df,
+                pandas_index,
+                target_domain,
+                usubjid,
+            )
+
+            if dirty_row is not None:
+                actual_dirty = self._normalize_value(
+                    dirty_row[variable]
+                )
+            else:
+                actual_dirty = ""
+
+        original_match = self._values_match(
+            actual_original,
+            expected_original,
+        )
+        dirty_match = self._values_match(
+            actual_dirty,
+            expected_injected,
+        )
+
+        imputation_match = original_match and dirty_match
+
+        return self._build_result_row(
+            rule_id=rule_id,
+            error_id=error_id,
+            audit_domain=audit_domain,
+            target_domain=target_domain,
+            usubjid=usubjid,
+            variable=variable,
+            audit_row_index=row_index,
+            csv_row_index_checked=csv_row_number,
+            expected_original_value=expected_original,
+            actual_original_value=actual_original,
+            expected_injected_value=expected_injected,
+            actual_dirty_value=actual_dirty,
+            original_match=(
+                MatchResult.YES if original_match else MatchResult.NO
+            ),
+            dirty_match=(
+                MatchResult.YES if dirty_match else MatchResult.NO
+            ),
+            imputation_match=(
+                MatchResult.YES if imputation_match else MatchResult.NO
+            ),
+            validation_status=(
+                ValidationStatus.PASS
+                if imputation_match
+                else ValidationStatus.FAIL
+            ),
+            comments=(
+                "Imputation verified successfully"
+                if imputation_match
+                else "Original or dirty value mismatch"
+            ),
+        )
