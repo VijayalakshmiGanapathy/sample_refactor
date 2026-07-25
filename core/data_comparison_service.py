@@ -1597,3 +1597,21 @@ class DataComparisonService:
                 else "New column injection mismatch"
             ),
     )
+
+    def _validate_value_change(
+        self,
+        rule_id: str,
+        error_id: str,
+        audit_domain: str,
+        target_domain: str,
+        usubjid: str,
+        variable: str,
+        row_index,
+        csv_row_number,
+        pandas_index,
+        expected_original,
+        expected_injected,
+        original_df: pd.DataFrame,
+        dirty_df: pd.DataFrame,
+    ) -> dict:
+        pass
